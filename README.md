@@ -41,4 +41,4 @@ npm start            # runs on http://localhost:3000
 
 ---
 
-**Developed by Ajay | MCA Mini Project | CMR Engineering College | 2025–2026**
+**Developed by Shrividya | MCA**
